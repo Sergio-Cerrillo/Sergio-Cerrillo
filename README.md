@@ -1,6 +1,6 @@
 # Hi 👋, I'm Sergio 🇪🇸🇬🇧
 
-I'm a student of **Development of Cross-Platform Applications (DAM)** and passionate about **Front-End Development**. Here, you will find the projects I upload to share with the community.
+I'm a **Developer of Cross-Platform Applications (DAM)** and passionate about **Front-End Development**. Here, you will find the projects I upload to share with the community.
 
 ---
 ## 🚀 Tech Stack
