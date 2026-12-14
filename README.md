@@ -182,22 +182,6 @@ My main areas of interest include:
 
 ---
 
-## 📈 GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sergio-Cerrillo&show_icons=true&theme=transparent&hide_border=true&title_color=14B8A6&icon_color=14B8A6&text_color=94A3B8&include_all_commits=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sergio-Cerrillo&layout=compact&theme=transparent&hide_border=true&title_color=14B8A6&text_color=94A3B8" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sergio-Cerrillo&bg_color=0d1117&color=14b8a6&line=14b8a6&point=ffffff&area=true&hide_border=true" width="95%" />
-
-</div>
-
----
-
 ## 🤝 Let's Work Together
 
 I'm open to freelance projects and collaborations with businesses, startups and development teams looking to build or improve their digital solutions.
